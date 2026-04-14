@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Досмаил Ерасыл - Портфолио</title>
+  </head>
+  <body id="body">
+    <header id="header">
+      <nav>
+        <ul id="nav-list">
+          <li><a href="#main">обо мне</a></li>
+          <li><a href="#hed">хобби</a></li>
+          <li><a href="#">предметы</a></li>
+          <li><a href="#">увлечения</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div>
+        <h1 id="head">Привет! Я <br />Досмаил Ерасыл</h1>
+        <h4>я ученик второго курса JIHC, учусь на программиста и дизайнера</h4>
+        <button id="submit-btn">Написать</button>
+      </div>
+      <div>
+        <img
+          src="WhatsApp Image 2026-04-14 at 09.21.15-Photoroom.png"
+          alt="Ерасыл"
+          id="my-photo"
+        />
+      </div>
+    </main>
+
+    <div id="hed">
+      <div id="kl">
+        <h2>Про меня</h2>
+        <p>
+          Ты — человек, который не стоит на месте. Твой brain постоянно
+          генерирует идеи, а heart требует новых впечатлений. Ты ценишь моменты,
+          которые можно назвать "a bit special", и стремишься к результатам,
+          которые выглядят "out of this world".
+        </p>
+        <p>
+          Ты не просто потребляешь контент, ты создаешь его. Можешь draw
+          наброски в блокноте или внезапно решить make clothes, чтобы выделиться
+          из толпы.
+        </p>
+        <p>
+          Ты мастерски умеешь use social media и text your friends, всегда в
+          курсе того, что стоит watch online. Возможно, ты даже ведешь свой
+          vlog, делясь мыслями с миром.
+        </p>
+      </div>
+      <img src="output-onlinepngtools (58).png" alt="Work" id="second-img" />
+    </div>
+    <div id="tri">
+      <h2>Мои увлечения</h2>
+      <div id="grid">
+        <p>Волейбол</p>
+        <p>Видеоигры</p>
+        <p>Футбол</p>
+        <p>кодинг</p>
+        <p>Дизайн</p>
+        <p>3Д</p>
+      </div>
+    </div>
+
+    <script>
+      // 1. Настройка Body
+      const body = document.getElementById("body");
+      body.style.fontFamily = "'Segoe UI', Roboto, sans-serif";
+      body.style.margin = "0";
+      body.style.color = "white";
+      body.style.backgroundColor = "#1a1a1a";
+
+      // 2. Настройка Header
+      const header = document.getElementById("header");
+      header.style.backgroundColor = "#212529";
+      header.style.padding = "20px";
+      header.style.position = "sticky";
+      header.style.top = "0";
+      header.style.zIndex = "1000";
+
+      const navList = document.getElementById("nav-list");
+      navList.style.listStyle = "none";
+      navList.style.margin = "0";
+      navList.style.padding = "0";
+      navList.style.display = "flex";
+      navList.style.justifyContent = "center";
+
+      document.querySelectorAll("#nav-list a").forEach((link) => {
+        link.style.color = "#f1c40f";
+        link.style.textDecoration = "none";
+        link.style.margin = "0 20px";
+        link.style.fontWeight = "bold";
+        link.style.textTransform = "uppercase";
+        link.style.fontSize = "14px";
+      });
+
+      // 3. Первая секция (Main)
+      const main = document.getElementById("main");
+      main.style.display = "flex";
+      main.style.alignItems = "center";
+      main.style.justifyContent = "center";
+      main.style.minHeight = "90vh";
+      main.style.gap = "200px";
+      main.style.padding = "0 50px";
+
+      const h1 = document.getElementById("head");
+      h1.style.fontSize = "65px";
+      h1.style.margin = "0 0 20px 0";
+      h1.style.lineHeight = "1.1";
+
+      const photo = document.getElementById("my-photo");
+      if (photo) {
+        photo.style.width = "450px"; // Уменьшил до адекватного размера
+        photo.style.height = "auto";
+        photo.style.borderRadius = "30px";
+        photo.style.boxShadow = "0 20px 40px rgba(0,0,0,0.5)";
+      }
+
+      // 4. Кнопка
+      const btn = document.getElementById("submit-btn");
+      if (btn) {
+        btn.style.backgroundColor = "#f1c40f";
+        btn.style.color = "#1a1a1a";
+        btn.style.fontWeight = "bold";
+        btn.style.border = "none";
+        btn.style.padding = "15px 40px";
+        btn.style.borderRadius = "50px";
+        btn.style.cursor = "pointer";
+        btn.style.fontSize = "18px";
+        btn.style.transition = "0.3s";
+
+        btn.onmouseover = () => (btn.style.backgroundColor = "#ffdb58");
+        btn.onmouseout = () => (btn.style.backgroundColor = "#f1c40f");
+        btn.onclick = () => alert("Сообщение отправлено!");
+      }
+
+      // 5. Вторая секция (Hed)
+      const hed = document.getElementById("hed");
+      hed.style.maxHeight = "80vh";
+      hed.style.display = "flex";
+      hed.style.flexDirection = "row-reverse";
+      hed.style.alignItems = "center";
+      hed.style.justifyContent = "center";
+      hed.style.backgroundColor = "#212529";
+      hed.style.gap = "200px";
+      hed.style.padding = "200px";
+
+      const tri = document.getElementById("tri");
+      tri.style.maxHeight = "80vh";
+      tri.style.display = "flex";
+      tri.style.flexDirection = "column";
+      tri.style.alignItems = "center";
+      tri.style.justifyContent = "center";
+      tri.style.backgroundColor = "#212529";
+      tri.style.gap = "80px";
+      tri.style.padding = "200px";
+
+      const grid = document.getElementById("grid");
+      grid.style.display = "grid";
+      grid.style.gridTemplateColumns = "repeat(3, 1fr)";
+      grid.style.gridTemplateRows = "repeat(2, 1fr)";
+      grid.style.width = "500px";
+
+      const kl = document.getElementById("kl");
+      kl.style.lineHeight = "2";
+
+      const secondImg = document.getElementById("second-img");
+      if (secondImg) {
+        secondImg.style.width = "400px";
+        secondImg.style.borderRadius = "20px";
+      }
+    </script>
+  </body>
+</html>
